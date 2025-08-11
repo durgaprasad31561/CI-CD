@@ -1,208 +1,800 @@
-                              CI/CD & Cloud DevOps
-                           ---------------------------
+                              CI/CD & Cloud DevOps
+                           ---------------------------
 
 Module-1: GIT
 Module-2: Jenkins
 Module-3: Docker
 Module-4: Kubernetes
---------------------------------------------------------------------
+---
 
 Cloud DevOps:
--------------
-    - DevOps is the set of tools/practices that aims to bridge the gap between Development team & Operations team
-                    (Dev)             (Ops)
-                    Build      +     Deploy (URL-domain)
-    - The goal of DevOps to develop applications/software 
-                  1. Faster
-                  2. Reliable
-                  3. Collaboration(Interaction b/w teams)
-    - Key principles of DevOps
-                  1. Automation
-                  2. CICD( Continuous Integration & Continuous Deployment)
-                  3. Collaboration 
+---
+    - DevOps is the set of tools/practices that aims to bridge the gap between Development team & Operations team
+                    (Dev)             (Ops)
+                    Build      +     Deploy (URL-domain)
+    - The goal of DevOps to develop applications/software
+                  1. Faster
+                  2. Reliable
+                  3. Collaboration(Interaction b/w teams)
+    - Key principles of DevOps
+                  1. Automation
+                  2. CICD( Continuous Integration & Continuous Deployment)
+                  3. Collaboration
 
 Note: Cloud DevOps
-         - DevOps in cloud environment is known as Cloud DevOps(AWS, AZURE, GCP etc)
+         - DevOps in cloud environment is known as Cloud DevOps(AWS, AZURE, GCP etc)
 
 CI/CD
------
-  
-    - It is modern DevOps practice used in software development now a days in order to Automate and Streamline the process of integrating the code changes and deliver them to users 
+---
+ 
+    - It is modern DevOps practice used in software development now a days in order to Automate and Streamline the process of integrating the code changes and deliver them to users
 
- CI:
- ---
-    - In this particular category Developers frequently push the code to a shared repository
+ CI:
+ ---
+    - In this particular category Developers frequently push the code to a shared repository
 
- CD: 
- ---
-    - There are 2 interpretations for CD 
-         1. Cloud Delivery
-                - Code changes are automatically prepare for release
+ CD:
+ ---
+    - There are 2 interpretations for CD
+         1. Cloud Delivery
+                - Code changes are automatically prepare for release
 
- 
-         2. Cloud Deployment
-                - Code changes that are automatically deploy
+ 
+         2. Cloud Deployment
+                - Code changes that are automatically deploy
 
 
-                                 MODULE-1
-                             -----------------
-                                   GIT
-                           ----------------------
+                                 MODULE-1
+                             -----------------
+                                   GIT
+                           ----------------------
 List of Topics:
---------------
-    1. Introduction to VCS(Version Controlled System) & GIT
-    2. GIT Installation (Local)
-    3. GITHUB Account Creation 
-    4. GIT Configuration with GITHUB
-    5. Getting started with GIT / GIT Basics
-    6. Working with Branches
-    7. Remote Repositories
-    8. Collaboration Workflow
-    9. GIT tools
-------------------------------------
+---
+    1. Introduction to VCS(Version Controlled System) & GIT
+    2. GIT Installation (Local)
+    3. GITHUB Account Creation
+    4. GIT Configuration with GITHUB
+    5. Getting started with GIT / GIT Basics
+    6. Working with Branches
+    7. Remote Repositories
+    8. Collaboration Workflow
+    9. GIT tools
+---
 
 1.Introduction to VCS(Version Controlled System) & GIT
 
 
-------------------------------------
-2. GIT Installation 
-      - Download GIT
-      - Install the same
-      - To check whether GIT is installed or not
-            CMD: 
-                  git --version 
------------------------------------
+---
+2. GIT Installation
+      - Download GIT
+      - Install the same
+      - To check whether GIT is installed or not
+            CMD:
+                  git --version
+---
 3. GITHUB Account creation
-       - GITHUB account creation
-------------------------------------
+       - GITHUB account creation
+---
 4. GIT configuration with GITHUB
 
 CMD:
-   git config --global user.name ""
+   git config --global user.name ""
 
-   git config --global user.password "Harshi@2006"
+   git config --global user.password "Harshi@2006"
 
-   git config --list  (we will get all the list of username and passwords here)
+   git config --list  (we will get all the list of username and passwords here)
 
-   
+ 
 Deconfiguring accounts
---------------------
+---
 if we have 2nd account we should unregister 1st account and we should open another account
 
- git config --global --unset user.name 
- git config --global --unset user.password
+ git config --global --unset user.name
+ git config --global --unset user.password
 
-  
- 	unset is keyword used for unsetting the old one
+ 
+ 	unset is keyword used for unsetting the old one
 
 
 1.Introduction to Version Controlled System & GIT
--------------------------------------------------
+---
 
 -VCS Stands for Version Controlled System
 
 -It records changes made to file (especially code changes) over the time so that
 
-   1.Revisit earlier versions/files
-   2.Track who can made what changes
-   3.Colloboration within others
-   
+   1.Revisit earlier versions/files
+   2.Track who can made what changes
+   3.Colloboration within others
+ 
 EX: It runs like "time machine"
- 
-        naming conventions for versions:     project_v1,proj2,project_3
+ 
+        naming conventions for versions:     project_v1,proj2,project_3
 
 - Types of VCS
-  ---------
-   -There are 3 types of VCS
-    1.Local VCS
-    2.Centralised VCS
-    3.Distributed VCS
+  ---------
+   -There are 3 types of VCS
+    1.Local VCS
+    2.Centralised VCS
+    3.Distributed VCS
 
 1.Local version controlled system
----------------------------------
-  - working on GIT without remotely
- 
+---
+  - working on GIT without remotely
+ 
 2.Centralised VCS
-------------------
-   - Working on server(code resides on server)
+---
+   - Working on server(code resides on server)
 
 3.Distributed VCS
------------------
-   - working on GIT with remotely
+---
+   - working on GIT with remotely
 
 GIT
 ---
- -GIT is Distributed VCS used primarily for tracking all the changes made in the source code over the software development
+ -GIT is Distributed VCS used primarily for tracking all the changes made in the source code over the software development
 
--It allows multiple developers to work on projects simultaneously without over writing each other changes
+ -It allows multiple developers to work on projects simultaneously without over writing each other changes
 
------------------------------------------------------------------
+---
 
-GIT Basics / Getting started with GIT
--------------------------------------
-   1. Create Repository
+5. GIT Basics / Getting started with GIT
+---
+   1. Create Repository
 
-          Step 1:
-             - Create a remote repository(GITHUB)
-             - Create a local repository (local System)
-                         - Create file in local repository
-                               1. Manual file creation
-                                          (html file)
-                               2. file creation using command prompt
-                                     CMD:
-                                         echo "What ever msg you want write here" >> abc.txt
-                         
-                   Note:  Files -> Untracked files 
+          Step 1:
+             - Create a remote repository(GITHUB)
+             - Create a local repository (local System)
+                         - Create file in local repository
+                               1. Manual file creation
+                                          (html file)
+                               2. file creation using command prompt
+                                     CMD:
+                                         echo "What ever msg you want write here" >> abc.txt
+ 
+                   Note:  Files -> Untracked files
 
-          Step 2: Initialize all my files to GIT
-                   CMD:
-                         git init
+          Step 2: Initialize all my files to GIT
+                   CMD:
+                         git init
 
-                Note: To check the status of files (untracked or tracked) 
-                   CMD: 
-                         git status
-                                 -> Untracked
+                Note: To check the status of files (untracked or tracked)
+                   CMD:
+                         git status
+                                 -> Untracked
 
-    2. Staging Area(Temporary space)
-               - Temporary space  to hold all the changes before  commit
-     
-                  CMD:
-                         git add ex1.txt (single file)
-                         git add . (multiple files)
-                                      
+    2. Staging Area(Temporary space)
+               - Temporary space  to hold all the changes before  commit
+ 
+                  CMD:
+                         git add ex1.txt (single file)
+                         git add . (multiple files)
+ 
 
 
-    3. Commit
-          - To commit all the changes made at staged area(temporary space)
-            
-                 CMD:
-                        git commit -m "first commit"
-                          
+    3. Commit
+          - To commit all the changes made at staged area(temporary space)
+ 
+                 CMD:
+                        git commit -m "first commit"
+ 
 
-    4. Create Branch
-          - We need to create a branch in  a local repository in order to add all my files
+    4. Create Branch
+          - We need to create a branch in  a local repository in order to add all my files
 
-                 CMD:
-                       git branch -M main
-                      
-    5. Remote Repository to GIT
-          - Assign remote repository to GIT (local)
-   
-                 CMD:
-                       git remote add origin https://github.com/durgaprasad31561/S201.git
+                 CMD:
+                       git branch -M main
+ 
+    5. Remote Repository to GIT
+          - Assign remote repository to GIT (local)
+ 
+                 CMD:
+                       git remote add origin https://github.com/durgaprasad31561/S201.git
 
-    6. Push
-          - To Push all the files from GIT to Remote Repository 
+    6. Push
+          - To Push all the files from GIT to Remote Repository
 
-                CMD:
-                      git push -u origin main
+                CMD:
+                      git push -u origin main
 
+    Note: The above are the commands which helps files to be moved from Local to Global(remote)
+
+    7. History
+          - GIT maintains a track of every record changes to your project
+          - You can use history commands to see what changes made, by whom and when
+
+               CMD:
+                     git log                   - It shows complete history of commits
+ 
+                     git log --oneline         - It shows summary of commits (with there Unique ID)
+ 
+                     git show <commit-id>      - It shows detailed way of specific commit
+
+                     git diff                  - It shows unstaged text (file)
+
+                     git diff --staged         - It shows staged text
+
+              Note:
+                  1. To compare two commits
+ 
+                      CMD:
+
+                           git diff <commit-1><commit-2>
+
+                  2. To show Commit by Author
+ 
+                      CMD:
+                          git log --author="durgaprasad31561"
+
+                  3. To show recent commits (assuming you work for 3 commits)
+ 
+                      CMD:
+                         git log --since="2 weeks ago"
+ 
+ 
+     8. Help
+           - If you want to learn how command works or if you forget any specific command about its options then we need use command Help
+
+               CMD:
+                    git help <commandName>    - It displays the document or manual which you ate looking for
+
+                           OR
+ 
+                    git <commandName> --help
+
+                           OR
+ 
+                    git <commandName> -h     - It displays  a bit summary of all the commands
+ 
+                    git help --all           - It displays all the commans in a git
+
+                    git help -g              - It gives a guide
+
+
+     9. Status
+              - This command helps to know the status of current working repository
+
+                 CMD:
+                      git status
+
+ 
+
+     10. Revert
+               - undo the commit made earlier and create a new commit for representing for undo action
+
+                  CMD:
+                       git revert <commit-id>
+
+     11. rm
+              - to remove files from current working directory / repository
+
+                    CMD:
+                         git rm <filename>
+
+     12.Tagging
+              - Tagging is a label or bookmark for a specific commit
+
+              - Tags are used to mark important changes in our project and also to track the history
+ 
+              - It is denoted by version V1.0,V2.0,V3.0
+
+              - Tags are of 2 types
+                    1. Light weight tag
+                    2. Annotated Tag
+
+ 
+        1.Light weight tag
+           -It is just simple name for a commit
+           -It is named tag
+
+              CMD: git tag <tagname>
+                   git tag V1.0
+
+
+        2.Annotated tag
+
+            - This tag stores name , date and message
+ 
+               CMD:
+                  git tag -a <tag name> -m "message"
+                  git tag -a V1.0 -m "Version-1"
+
+        Note:
+          1.To list all the tags
+
+            CMD:
+                 git tag
+
+          2.To show the details of the tag
+ 
+            CMD:
+                git show <tag name>
+                git show V1.0
+
+
+---
+6.working with Branches
+---
+      - In GIT,branch is a separate workspace where you can make some changes to existing project and also to try the new ideas without affecting the project
+
+      - WHY Branch is required?
+            -Developing new features or experimenting new ideas
+
+   1.Create a Branch
+      -To create branch
+ 
+          CMD:
+            git branch <branch-name>
+            git branch first
+
+   2. List branches
+       -To get the list of all branches
+ 
+          CMD:
+             git branch
+
+   3.Switch between branches
+       -To switch from one branch to another branch
+ 
+          CMD:
+             git checkout <branch-toshift>
+             git checkout first
+
+   Note:
+        - Create Branch & Switch to branch you created
+ 
+           CMD:
+                git checkout -b <branchname>
+
+   4. Adding files to newly created branch
+ 
+        Step 1: Initially we need to be in main branch
+                  CMD:
+                      git checkout main
+ 
+        Step 2: Create a branch
+                  CMD:
+                      git branch third
+ 
+        Step 3: Switch to newly created branch
+                  CMD:
+                      git checkout third
+ 
+        Step 4: Add files to branch
+
+          a. create file
+                  CMD:
+                       echo "Working with branches" >> b.txt
+ 
+          b. Add
+                  CMD:
+                       git add b.txt
+ 
+          c. commit
+                  CMD:
+                       git commit -m "fifth commit"
+ 
+          d. tag
+                  CMD:
+                       git tag -a "V2.O" -m "Versio-2"
+ 
+          e. push
+                  CMD:
+                       git push -u origin third
+
+ 
+    5. Merge Branches
+            - To merge two branches
+                            (Branch you created + Default branch)
+ 
+            - In order to merge the branch you created with main branch ,
+              initially you MUST be in main branch
+ 
+                     CMD:
+                         git merge third
+                                    (branches will merge)
+ 
+                         git push -u origin main
+                                    (We get all files in third to main also)
+
+    6. Deleting Branch
+               - To delete the branches we created
+ 
+               - It can be done in two ways
+                          a. Deleting local branch
+                          b. Deleting remote branch
+ 
+                    a. Deleting local branch
+                        CMD:
+                             git branch -d <branchName>
+                             git branch -d third
+                                  (check whether branch deleted or not)
+                                       CMD:
+                                            git branch
+
+                    b. Deleting remote branch
+                        CMD:
+                             git push origin --delete third
+
+                Note:
+                       1. To list all the branches
+                              CMD:
+                                  git branch
+ 
+                       2. To list all remote repository branches
+                              CMD:
+                                  git branch -r
+
+---
+8. Collaboration Workflow
+---
+             - It refers to the process where multiple developers to work on the same project using GIT
+             - Key elements of collaboration
+                   a. Remote Repository
+                         -
+                         - to/from this shared repository
+
+ 
+                   b. Branch
+                         -
+
+                   c. commit
+                         - Changes are saved with message or tag name describing what is done
+
+                   d. Push & Pull
+                         - Push sends local changes to Remote repository
+                         - Pull retrieves all the updates from Remote to Local repository
+
+ 
+
+             - Working Procedure
+ 
+                   1. Invitation (1st User)
+                          - Remote Repository
+                          - Settings
+                          - Collaboration
+
+                   2. Accept Invitation (2nd User)
+                          - Mail
+                          - Accept Invitation
+                          - Username of 1st user
+
+                   3. Clone Repository(2nd User)
+                          - git clone https://www.github.com/Durgaprasad31561/S201
+                        (Remote rep will clone to local machine)
+
+                   4. Modifications(2nd User)
+                          - File Created
+                            .
+                            .
+                            .
+                          - push
+
+                   5. 1st User
+                           - check modifications done by 2nd user is reflecting
+                               in 1st user repository(remote)
+        Note :
+              1.When push operation is completed by 2nd user
+               - 1st user cant push any more until and unless he pulls the same
+               -Pull
+                   Git pull
+                     (remote repository new files will be reflected to local repository )
+ 
+              2. Alternate way of implementing pull command
+                   - Pull    ->  fetch + merge
+
+                 CMD:
+                       git fetch origin
+                       git merge origin/main
+
+ 
+      Scenario:
+                To work on FSAD project (SDC-1) as a team
+ 
+                GIT collaboration
+
+            Step 1: (2nd user)
+                      Be ready with FSAD project(Desktop)
+ 
+            Step 2: (1st User)
+                      Create a Remote Repository (FSAD-project)
+                           - Send Invitation
+ 
+            Step 3: (2nd User)
+                      Accept Invitation
+
+            Step 4: (2nd User)
+                           Clone
+ 
+                        CMD:
+                          cd Desktop>
+                               - git clone https://www.github.com/durgaprasad31561/FSAD-P.git
+                                      (check that 2nd user get remote repository as local repository)
+            Step 5: (2nd user)
+                           Push
+ 
+                         CMD:
+                            cd FSAD-P
+
+                         a. Initialization
+                                 CMD:
+                                      git init
+ 
+                         b. Staged Area
+                                 CMD:
+                                      git add .
+
+                         c. commit
+                                 CMD:
+                                      git commit -m "initial commit"
+ 
+                         d. tag
+                                 CMD:
+                                      git tag V1.O
+
+                         e. branch
+                                 CMD:
+                                      git branch -M main
+ 
+                         f. Remote Repository
+                                 CMD:
+                                      git remote add origin "https://www.github.com/durgaprasad31561/FSAD-P.git
+
+                         g. push
+                                 CMD:
+                                      git push -u origin main
+ 
+                  Note:
+                        Create a react app(VS code) and make sure it is reflecting in GITHUB repository
+ 
+                           Step-1:
+                                   (REACT-BRS) -> Desktop
+ 
+                           Step-2:
+                                   Access this through VS code
+                                      cd Desktop
+                                         -cd React-BRS
+                                               - code .
+
+                           Step-3:
+                                 Create a remote repository
+                                       (REACT-BRS)
+ 
+                           Step-4:
+                                 Create React application (REACT-BRS)
+
+                                        cd REACT-BRS>
+                                               npx create-react-app myapp
+
+                                  Note: npm start
+                                           https://localhost:3000
+ 
+                                   cd myapp>
+                                             git init
+                                             git add .
+                                             git commit -m "first commit of react app"
+                                             git tag V1.O
+                                             git branch -M main
+                                             git remote add origin "https://www.github.com/durgaprasad31561/REACT-BRS.git"
+                                             git push -u origin main
+
+                              Note: react app is now reflecting in GITHUB repository
+
+
+7. Remote Repositories
+---
+       - It is a shared repository where our project resides
+       - Key concepts of Remote repository
+                    - Collaboration
+                    - Remote Repository commands
+                               a. git clone
+                               b. git remote add origin "https://www.github.com/durgaprasad31561/repository_name.git"
+                               c. git pull
+                               d. git fetch (git merge)
+                               e. git branch -r(list of all branches from remote repository)
+
+      - Remote Repository will popularly called as GITHUB
+ 
+        Note: GIT Action
+                 - GIT Actions are commands or operations which are performed on local repository
+                               a. git init
+                               b. git add .
+                               c. git commit -m "first commit"
+                               d. git tag
+                               e. git branch
+                               f. git push
+ 
+      - GITHUB Pages/ GIT Action
+                - It used to implement CI/CD pipeline and to deploy your project in GITHUB
+                - GITHUB pages Terminology
+                              a. Events - Users or developers uses push and pull operations
+                              b. Jobs - It implements what job to be done after code changes
+                              c. Runners - Environment setup to run a job
+                              d. Steps - Process to be implemented
+                              e. Actions - It defines what is to be done at a time of deployment
+      - Working Procedure
+                - It demonstrates step by step procedure of how our project can be deployed in GITGUB
+
+                           Step1:
+                                  Push your project to GITHUB repository
+
+                           Step2: Add YML files
+                                   myapp(reactapp)
+                                              .GitHub/workflows(folder)
+                                                   - ci.yml
+                                                   - cd.yml
+                           Step3: package.json
+                                   - "predeploy": "npm run build"
+                                   - "deploy": "gh -pages -d dist"
+
+                           Step 4:
+                                   - Go to terminal, Install the following module to support GITHUB pages
+ 
+                                               - npm install gh-pages --save-dev
+                                                                   (gh pages npm)
+
+                           Step 5:
+                                  Run in terminal-
+                                              npm run build
+
+
+       Note: What is YML file(.YML)
+                      - YML is a type of text file to used to store settings or data in the way that is easy for people to read & write
+                      - Often used ad alternative to JSON or XML
+                      - Typically uses the .yml or .yaml file extension (both are valid)
+                      - YML/YAML file contains
+                             1. Events
+                             2. Jobs
+                             3. Runners
+                             4. Steps
+                             5. Actions
+
+---
+
+9. GIT Tools
+         - Some of the very popular GIT Tools which are widely used in software industry and expected to learn by every developer are
+                   1. GIT CLI
+                         - CLI stands for Command Line Interface
+                         - It is a core tool which helps to interact with GIT
+                         - Commands
+                                 (Discussed earlier)
+
+                   2. GITHUB
+                         - The tool which is most powerful and used by millions of developers in software industry
+                         - It is a shared repository which is popularly known as remote repository
+                         - Features:
+                                a. Repository Hosting
+                                b. Cloning
+                                c. Pull requests
+                                d. GITHUB Pages / Actions
+                         - Commands
+                                (Discussed earlier)
+ 
+                   3. VS Code with GIT Integration
+                         - It is one of the popular integrated tool used in industry to design and deploy applications
+                         - Commands
+                                VS Code Terminal -> GIT Commands
+
+
+                   4. GitLab
+                         - GitLab is a web based DevOps platform that provides tools for the entire software development lifecycle.
+                         - It is similar GITHUB but comes with built-in CI/CD(Continuous Integration/Continuous Deployment) features
+                         - You can host code repositories, manage projects, track issues, and automate deployment all in one place 
+                      Features:
+                             1. Built in CI/CD
+                             2. Issue Tracking 
+                             3. Self Hosting Option
+
+                      How to access GitLab:
+                             https://gitlab.com/username/repo.git
+                             
+
+                   5. GITBash
+ 
+                   6. Bitbucket
 
          
+                  Note: SourcetreeGIT
+                        TortiseGIT
+
+
+--------------------------------------------------------------------------------------------------------------
+
+                                              MODULE-2
+                                            ------------
+                                              JENKINS
+                                          ----------------
+
+Topics:
+---------
+          1. Introduction to JENKINS
+          2. Installations
           
 
+
+
+
+
+
+
+
+
+
+
+1. Introduction to JENKINS
+----
+            - Jenkins is a open source automated system which is used to implement CI/CD(Continuous Integration/Continuous Deployment)
+                           CI- Continuous Integration(Build)
+                           CD- Continuous Deployment(Deploy)
+            - It allows developers to
+                      a. Automatically build code
+                      b. Automatically test code        
+                      c. Automatically deploy
+                      d. Track build history
+
+            - Key Features of JENKINS
+                      a. Open source
+                      b. Automated
+                      c. Cross Platform(You can work on any System like OS, MAC OS...)
+                      d. Extension plug-ins(1800)
+                      e. Integrated with everything
+                                     (GIT, GITHUB, Docker, etc)
+                      f. Written in JAVA
+
+           - History
+                     
+                      
+
+
+
+
+
+
+
+
+
+
+
+
+2. Installations
+----
+
+              - In order to work with JENKINS we must have the following software's 
+                        https://tinyurl.com/cicd-software
+                             a. Java-21 (JDK & JRE)
+                             b. Apache Tomcat Server(9.0)
+                             c. JENKINS
+                             d. Maven(Extension to be added)
 
  
 
 
 
+
+ 
+ 
+
+ 
+ 
+
+
+ 
+ 
+
+ 
+ 
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+
+
+
+ 
