@@ -1,0 +1,208 @@
+                              CI/CD & Cloud DevOps
+                           ---------------------------
+
+Module-1: GIT
+Module-2: Jenkins
+Module-3: Docker
+Module-4: Kubernetes
+--------------------------------------------------------------------
+
+Cloud DevOps:
+-------------
+    - DevOps is the set of tools/practices that aims to bridge the gap between Development team & Operations team
+                    (Dev)             (Ops)
+                    Build      +     Deploy (URL-domain)
+    - The goal of DevOps to develop applications/software 
+                  1. Faster
+                  2. Reliable
+                  3. Collaboration(Interaction b/w teams)
+    - Key principles of DevOps
+                  1. Automation
+                  2. CICD( Continuous Integration & Continuous Deployment)
+                  3. Collaboration 
+
+Note: Cloud DevOps
+         - DevOps in cloud environment is known as Cloud DevOps(AWS, AZURE, GCP etc)
+
+CI/CD
+-----
+  
+    - It is modern DevOps practice used in software development now a days in order to Automate and Streamline the process of integrating the code changes and deliver them to users 
+
+ CI:
+ ---
+    - In this particular category Developers frequently push the code to a shared repository
+
+ CD: 
+ ---
+    - There are 2 interpretations for CD 
+         1. Cloud Delivery
+                - Code changes are automatically prepare for release
+
+ 
+         2. Cloud Deployment
+                - Code changes that are automatically deploy
+
+
+                                 MODULE-1
+                             -----------------
+                                   GIT
+                           ----------------------
+List of Topics:
+--------------
+    1. Introduction to VCS(Version Controlled System) & GIT
+    2. GIT Installation (Local)
+    3. GITHUB Account Creation 
+    4. GIT Configuration with GITHUB
+    5. Getting started with GIT / GIT Basics
+    6. Working with Branches
+    7. Remote Repositories
+    8. Collaboration Workflow
+    9. GIT tools
+------------------------------------
+
+1.Introduction to VCS(Version Controlled System) & GIT
+
+
+------------------------------------
+2. GIT Installation 
+      - Download GIT
+      - Install the same
+      - To check whether GIT is installed or not
+            CMD: 
+                  git --version 
+-----------------------------------
+3. GITHUB Account creation
+       - GITHUB account creation
+------------------------------------
+4. GIT configuration with GITHUB
+
+CMD:
+   git config --global user.name ""
+
+   git config --global user.password "Harshi@2006"
+
+   git config --list  (we will get all the list of username and passwords here)
+
+   
+Deconfiguring accounts
+--------------------
+if we have 2nd account we should unregister 1st account and we should open another account
+
+ git config --global --unset user.name 
+ git config --global --unset user.password
+
+  
+ 	unset is keyword used for unsetting the old one
+
+
+1.Introduction to Version Controlled System & GIT
+-------------------------------------------------
+
+-VCS Stands for Version Controlled System
+
+-It records changes made to file (especially code changes) over the time so that
+
+   1.Revisit earlier versions/files
+   2.Track who can made what changes
+   3.Colloboration within others
+   
+EX: It runs like "time machine"
+ 
+        naming conventions for versions:     project_v1,proj2,project_3
+
+- Types of VCS
+  ---------
+   -There are 3 types of VCS
+    1.Local VCS
+    2.Centralised VCS
+    3.Distributed VCS
+
+1.Local version controlled system
+---------------------------------
+  - working on GIT without remotely
+ 
+2.Centralised VCS
+------------------
+   - Working on server(code resides on server)
+
+3.Distributed VCS
+-----------------
+   - working on GIT with remotely
+
+GIT
+---
+ -GIT is Distributed VCS used primarily for tracking all the changes made in the source code over the software development
+
+-It allows multiple developers to work on projects simultaneously without over writing each other changes
+
+-----------------------------------------------------------------
+
+GIT Basics / Getting started with GIT
+-------------------------------------
+   1. Create Repository
+
+          Step 1:
+             - Create a remote repository(GITHUB)
+             - Create a local repository (local System)
+                         - Create file in local repository
+                               1. Manual file creation
+                                          (html file)
+                               2. file creation using command prompt
+                                     CMD:
+                                         echo "What ever msg you want write here" >> abc.txt
+                         
+                   Note:  Files -> Untracked files 
+
+          Step 2: Initialize all my files to GIT
+                   CMD:
+                         git init
+
+                Note: To check the status of files (untracked or tracked) 
+                   CMD: 
+                         git status
+                                 -> Untracked
+
+    2. Staging Area(Temporary space)
+               - Temporary space  to hold all the changes before  commit
+     
+                  CMD:
+                         git add ex1.txt (single file)
+                         git add . (multiple files)
+                                      
+
+
+    3. Commit
+          - To commit all the changes made at staged area(temporary space)
+            
+                 CMD:
+                        git commit -m "first commit"
+                          
+
+    4. Create Branch
+          - We need to create a branch in  a local repository in order to add all my files
+
+                 CMD:
+                       git branch -M main
+                      
+    5. Remote Repository to GIT
+          - Assign remote repository to GIT (local)
+   
+                 CMD:
+                       git remote add origin https://github.com/durgaprasad31561/S201.git
+
+    6. Push
+          - To Push all the files from GIT to Remote Repository 
+
+                CMD:
+                      git push -u origin main
+
+
+         
+          
+
+
+ 
+
+
+
